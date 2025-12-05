@@ -1,0 +1,145 @@
+package myMain;
+import java.util.Scanner;
+import java.util.Arrays;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.HashMap;
+import java.util.LinkedList;
+import java.util.Queue;
+import java.io.FileNotFoundException;
+import java.io.DataInput;
+import java.io.File;
+
+public class UltimateComputer {
+	
+	static Scanner userinput = new Scanner(System.in);
+
+
+private static void DisplayAPP() {
+	System.out.println("\tNothing will work,\n");
+	System.out.format("%30s","Unless you do.");
+
+}
+
+private static void TextArtAPP() {
+	String[] arts = new String[] {
+            // 0: Rocket
+            "           /\\\n" +
+            "          /  \\\n" +
+            "         /====\\\n" +
+            "        /  ||  \\\n" +
+            "       /___||___\\\n" +
+            "          /\\\n" +
+            "         /  \\\n" +
+            "        /____\\\n" +
+            "         |  |\n" +
+            "         |  |\n" +
+            "        /____\\\n" +
+            "        |    |\n" +
+            "       /| |  |\\\n" +
+            "      /_|_|__|_\\\n" +
+            "        /_\\/_\\\n" +
+            "         /_/\\_\\\n" +
+            "         /_/\\_\\\n" +
+            "        /_/  \\_\\\n" +
+            "        \\_\\  /_/\n" +
+            "         \\_\\/_/\n" +
+            "          \\_/\n",
+            };
+	
+			System.out.println("\n--- Rocket Art ---");
+			System.out.println(arts[0]);
+
+}
+
+private static void CalculatorAPP() {
+	double x;
+	double y;
+	System.out.print("Please choose a number (at or above 1):");
+	x = userinput.nextDouble();
+	System.out.print("Please choose another number (same req.):");
+	y = userinput.nextDouble();
+	
+	System.out.format(x + " + " + y + " = %.3f\n", x + y);
+	System.out.format(x + " - " + y + " = %.3f\n", x - y);
+	System.out.format(x + " * " + y + " = %.3f\n", x * y);
+	System.out.format(x + " / " + y + " = %.3f\n", x / y);
+	System.out.format("Log " + y + " (" + x + ") = %.6f\n", Math.log(x)/Math.log(y));
+}
+
+private static void BinaryCalculatorAPP() {
+	String x;
+	String y;
+	System.out.print("Please choose a number in binary:");
+	x = userinput.nextLine();
+	System.out.print("Please choose another number (same req.):");
+	y = userinput.nextLine();
+	
+	System.out.format("Sum is : " + Integer.toBinaryString(Integer.parseInt(x,2) + Integer.parseInt(y,2)));
+	System.out.format("\nDifference is : " + Integer.toBinaryString(Integer.parseInt(x,2) - Integer.parseInt(y,2)));
+	System.out.format("\nProduct is : " + Integer.toBinaryString(Integer.parseInt(x,2) * Integer.parseInt(y,2)));
+	System.out.format("\nQuotient is : " + Integer.toBinaryString(Integer.parseInt(x,2) / Integer.parseInt(y,2)));
+
+}
+
+private static void EncouragementAPP() {
+	
+}
+
+private static void DiceAPP() {
+	
+}
+
+private static void OppishAPP() {
+	
+}
+
+private static void FibonacciAPP() {
+	
+}
+
+private static void DoubleFactorialAPP() {
+	
+}
+
+	public static void main (String[] args){  
+		 int choice = 0;
+		 
+		 while (choice != 10) {
+			 printMenu();
+			 System.out.print("Enter your choice: ");
+			 choice = userinput.nextInt();
+			 userinput.nextLine();
+		 
+		 
+		 if (choice == 1) DisplayAPP();
+		 else if (choice == 2) TextArtAPP();
+		 else if (choice == 3) CalculatorAPP();
+		 else if (choice == 4) BinaryCalculatorAPP();
+		 else if (choice == 5) EncouragementAPP();
+		 else if (choice == 6) DiceAPP();
+		 else if (choice == 7) OppishAPP();
+		 else if (choice == 8) FibonacciAPP();
+		 else if (choice == 9) DoubleFactorialAPP();
+		 else if (choice == 10) System.out.print("Program Ending");
+		 else System.out.println("Invalid Choice");
+		 
+		 }
+	}
+	 
+
+	 static void printMenu() {
+		 System.out.println("\n---Ultimate Computer Menu---");
+		 System.out.println("1. Display App");
+		 System.out.println("2. Text File App");
+		 System.out.println("3. Calculator App");
+		 System.out.println("4. Binary Calculator App");
+		 System.out.println("5. Encouragement App");
+		 System.out.println("6. Dice App");
+		 System.out.println("7. Oppish App");
+		 System.out.println("8. Fibonacci App");
+		 System.out.println("9. Double Factorial App");
+		 System.out.println("10. Exit");
+	 }
+}
